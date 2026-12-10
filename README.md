@@ -1,41 +1,50 @@
 ![Sahin Erdemir — Product Designer & Digital Product Builder](./assets/profile-banner.svg)
 
-## About
+I'm a product designer in Miami with 20+ years of interface, brand and product work. I design in Figma and build with AI coding agents, from the first sketch to a working product.
 
-I design and build digital products at the intersection of **design, technology and AI**. My work spans product strategy, user experience, interface design and AI-assisted development, with a focus on translating complex business needs into intuitive digital experiences.
-
-Based in Miami, Florida · Founder, ELAI Studio
-
-## What I do
-
-| Discipline | Focus |
-| :--- | :--- |
-| **Product Design** | UX strategy, UI design, prototyping and design systems |
-| **Digital Development** | Responsive websites, web applications and product implementation |
-| **AI & Automation** | AI-assisted workflows, integrations and process automation |
-| **Digital Strategy** | Product planning, experience architecture and delivery |
+**[Portfolio](https://sahinerdemir.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/erdemirs) · [Behance](https://www.behance.net/erdemirs) · [X](https://x.com/erdemirs)
 
 ## Selected work
 
-| Project | Focus |
+| Project | What it is | Role |
+| :--- | :--- | :--- |
+| **[RustJX](https://rustjx.com)** | A Rust framework that renders React on the server | Product Designer |
+| **[Inkspect](https://inkspect.ai)** | AI code review built for coding agents | Product Designer |
+| **[Peopi](https://peopi-prototype.vercel.app)** · [code](https://github.com/sahinerdemir/peopi-prototype) | Proximity-based professional networking app | Concept, UX/UI, prototype |
+| **[Elmia DMC](https://elmiadmc.com)** · [code](https://github.com/sahinerdemir/ElmiaDMC) | Website, CRM and operations platform | Brand, UX/UI, build |
+| **[Oorly](https://www.oorly.com)** | B2B SaaS web accessibility platform | Brand, product design |
+| **[U.CAN.BE](https://ucanbedigital.com)** | Digital product and creative agency, Istanbul and Miami | Co-Founder, Creative Director |
+
+## Playground
+
+Small interactive experiments on my portfolio, built to test an idea in the browser.
+
+| Experiment | What it explores |
 | :--- | :--- |
-| **[Peopi](https://github.com/sahinerdemir/peopi-prototype)** · Product Prototype | Interactive product prototyping and user-centered experience design. |
-| **[Elmia DMC](https://github.com/sahinerdemir/elmia-dmc-2026)** · Travel & Tourism | A digital experience for destination management services and travel planning. |
-| **FBO Limos** · Aviation & Transportation | A digital platform for premium ground transportation serving private aviation and FBO clients. |
-| **Cadillac MiMo** · Hospitality Technology | A hotel platform in development, focused on room reservations, direct sales, inventory and pricing management, with planned integrations for Booking.com, Expedia and Airbnb. |
+| **[Color & Contrast](https://sahinerdemir.vercel.app/playground/color-contrast)** | Accessible color pairs, checked as you pick them |
+| **[Paddle Tennis](https://sahinerdemir.vercel.app/playground/tennis)** | Game feel: five opponents, each with a tell before its trick |
+| **[Keystrike](https://sahinerdemir.vercel.app/playground/keystrike)** | A timed typing test where the only rival is your own best |
 
-Some commercial projects are privately maintained. Their source code is not shared here.
+## More builds
 
-## Tools & technologies
+Client sites and products I designed and built. Each repository links to its live site.
 
-**Design** — Figma · Design Systems · Interactive Prototyping
+[Cadillac MiMo](https://github.com/sahinerdemir/Cadillac-MiMo) · [LimoConnect](https://github.com/sahinerdemir/LimoConnect) · [Armina Stone](https://github.com/sahinerdemir/ArminaStone) · [Dogan VIP Rides](https://github.com/sahinerdemir/DoganVipRides.com) · [Vette](https://github.com/sahinerdemir/Vette) · [KRG](https://github.com/sahinerdemir/KRG) · [Su Erdemir](https://github.com/sahinerdemir/SuErdemir) · [Oleka Capital](https://github.com/sahinerdemir/Oleka.Rocks) · [Nisslar](https://github.com/sahinerdemir/nisslar)
 
-**Development** — React · Next.js · TypeScript · Supabase · Vercel
+Some commercial projects are private, so their code is not shared here.
 
-**Automation** — n8n · Make · AI-assisted development tools
+## What I do
+
+**Brand & identity** · **Strategy & positioning** · **Product design, UI & UX** · **Design systems & prototyping** · **AI-assisted build**
+
+## Tools
+
+**Design** — Figma · Design systems · Interactive prototyping
+
+**Build** — React · Next.js · TypeScript · Supabase · Vercel · AI coding agents
+
+**Automation** — n8n · Make
 
 ---
 
-### Let's build something meaningful.
-
-Open to product design, digital development and creative technology collaborations.
+Open to product design and design-and-build collaborations. Say hello through [my portfolio](https://sahinerdemir.vercel.app/#contact).
