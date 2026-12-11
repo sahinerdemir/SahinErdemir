@@ -2,7 +2,7 @@
 
 I'm a product designer in Miami with 20+ years of interface, brand and product work. I design in Figma and build with AI coding agents, from the first sketch to a working product.
 
-**[Portfolio](https://sahinerdemir.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/erdemirs) · [Behance](https://www.behance.net/erdemirs) · [X](https://x.com/erdemirs)
+**[Portfolio](https://sahinerdemir.com)** · [LinkedIn](https://www.linkedin.com/in/erdemirs) · [Behance](https://www.behance.net/erdemirs) · [X](https://x.com/erdemirs)
 
 ## Selected work
 
@@ -21,9 +21,9 @@ Small interactive experiments on my portfolio, built to test an idea in the brow
 
 | Experiment | What it explores |
 | :--- | :--- |
-| **[Color & Contrast](https://sahinerdemir.vercel.app/playground/color-contrast)** | Accessible color pairs, checked as you pick them |
-| **[Paddle Tennis](https://sahinerdemir.vercel.app/playground/tennis)** | Game feel: five opponents, each with a tell before its trick |
-| **[Keystrike](https://sahinerdemir.vercel.app/playground/keystrike)** | A timed typing test where the only rival is your own best |
+| **[Color & Contrast](https://sahinerdemir.com/playground/color-contrast)** | Accessible color pairs, checked as you pick them |
+| **[Paddle Tennis](https://sahinerdemir.com/playground/tennis)** | Game feel: five opponents, each with a tell before its trick |
+| **[Keystrike](https://sahinerdemir.com/playground/keystrike)** | A timed typing test where the only rival is your own best |
 
 ## More builds
 
@@ -47,4 +47,4 @@ Some commercial projects are private, so their code is not shared here.
 
 ---
 
-Open to product design and design-and-build collaborations. Say hello through [my portfolio](https://sahinerdemir.vercel.app/#contact).
+Open to product design and design-and-build collaborations. Say hello through [my portfolio](https://sahinerdemir.com/#contact).
